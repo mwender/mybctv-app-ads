@@ -6,9 +6,11 @@ The file is a copy of `https://mybctv.com/ads.txt`, which Wix does host (Marketi
 
 ## Updating it
 
-1. Edit `ads.txt` in Wix as usual.
-2. Run `bin/sync.sh` to copy the live `ads.txt` into `app-ads.txt`.
+1. Edit `ads.txt` in Wix as usual. Lines that belong only in `app-ads.txt` (app/CTV demand partners such as Take1) go in `app-ads-extra.txt` instead.
+2. Run `bin/sync.sh` to copy the live `ads.txt` into `app-ads.txt` and append `app-ads-extra.txt`.
 3. Commit and push `main`. GitHub Pages republishes in a minute or two.
+
+Never edit `app-ads.txt` by hand: the next sync overwrites it.
 
 ## The Wix redirect
 
